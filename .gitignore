@@ -26,3 +26,17 @@
 *.dpapi
 .env
 .env.*
+Library/
+Temp/
+Obj/
+obj/
+.secrets/
+*.token
+*.p8
+*.pk8
+*.ppk
+*.mobileprovision
+key.properties
+keystore.properties
+secrets.properties
+local.properties

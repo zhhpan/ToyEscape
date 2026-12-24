@@ -1,0 +1,2 @@
+docs/video/*.mp4 filter=lfs diff=lfs merge=lfs -text
+unityLibrary/src/main/assets/Videos/ShortDrama_02.mp4 filter=lfs diff=lfs merge=lfs -text

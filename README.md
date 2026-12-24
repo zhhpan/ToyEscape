@@ -1,20 +1,26 @@
 # 玩具越狱夜 · ToyEscape
 
-在 PICO 上玩的一款微缩圣诞屋 VR 沙盒。你是个 10 厘米高的玩具小人，屋里有一只巨型橘猫和十几个能上手玩的机关。
+**去看鲸鱼的旅客，请在厨房下车。**
 
-## 0.2.0 游玩预览
+圣诞夜，全家人刚睡着，你这只 10 厘米高的玩具就溜出了盒子。搭蒸汽火车爬上厨房台面，换乘一艘核桃船。拉下潜水杆，敲响铜钟，等一条 14 米长的鲸从头顶游过。回到客厅，墙上那片海又是怎么回事？
 
-两版都长 48 秒，分别用横、竖机位录自 Unity Play Mode，不是头显录屏。点封面打开 MP4。
+《玩具越狱夜》是一款 PICO VR 微缩沙盒。厨房、客厅和玩具房连成一座大屋，12 种玩法随你挑。可以忙着收齐壁炉上的六件手办，也可以整晚陪橘猫玩毛线球。
 
-| [横屏 · 1920×1080 · 60 fps](https://media.githubusercontent.com/media/zhhpan/ToyEscape/8a372f941e22a86eb3ec5c41c83a518176c7702a/docs/video/ToyEscape_0.2.0_Landscape_1080p60.mp4) | [竖屏 · 1080×1920 · 60 fps](https://media.githubusercontent.com/media/zhhpan/ToyEscape/8a372f941e22a86eb3ec5c41c83a518176c7702a/docs/video/ToyEscape_0.2.0_Vertical_1080x1920_60fps.mp4) |
-|:---:|:---:|
-| [<img src="docs/images/Trailer_Cover_16x9_2560x1440.webp" width="512" alt="玩具越狱夜横版宣传片">](https://media.githubusercontent.com/media/zhhpan/ToyEscape/8a372f941e22a86eb3ec5c41c83a518176c7702a/docs/video/ToyEscape_0.2.0_Landscape_1080p60.mp4) | [<img src="docs/images/Trailer_Cover_9x16_1080x1920.webp" width="162" alt="玩具越狱夜竖版宣传片">](https://media.githubusercontent.com/media/zhhpan/ToyEscape/8a372f941e22a86eb3ec5c41c83a518176c7702a/docs/video/ToyEscape_0.2.0_Vertical_1080x1920_60fps.mp4) |
+## 0.2.1 · 从厨房的海底到客厅的巨幕
 
-| 客厅 · 六车同场 | 厨房 · 鲸从船顶掠过 |
-| --- | --- |
-| ![六辆发条赛车并排起步](docs/images/race.jpg) | ![从泡泡穹顶看极光鲸和水母](docs/images/lagoon.jpg) |
-| **玩具房 · 武器剧场** | **客厅 · 飞行课** |
-| ![士兵掷出武器，金色闪电打中巨龙](docs/images/theatre.jpg) | ![骑扫帚穿过金环，右侧是月光下的冰山](docs/images/broom.jpg) |
+[![玩具越狱夜，点击观看两段相连的游戏短片](docs/images/Poster_Wide.jpg)](https://media.githubusercontent.com/media/zhhpan/ToyEscape/main/docs/video/ToyEscape_0.2.1.mp4)
+
+[播放详情页短片 · 1080p60](https://media.githubusercontent.com/media/zhhpan/ToyEscape/main/docs/video/ToyEscape_0.2.1.mp4) · 在 Unity Play Mode 中用独立机位拍摄，含后期剪辑与游戏内短剧选段，非头显录屏。
+
+| 圣诞树旁的橘猫 | 桌面发车 |
+| :---: | :---: |
+| ![橘猫从圣诞树旁探过头来](docs/images/Screenshot_01.jpg) | ![六辆发条赛车在立交赛道就位](docs/images/Screenshot_02.jpg) |
+| **水槽里的鲸** | **玩具房的红幕** |
+| ![巨鲸越过核桃船和发光水母](docs/images/Screenshot_03.jpg) | ![姜饼人迎战胡桃夹子](docs/images/Screenshot_04.jpg) |
+| **厨房大冒险** | **月光茶会** |
+| ![粉色马卡龙从巨大的餐盘前飞过](docs/images/Screenshot_05.jpg) | ![月下的剪纸鹿走上小桥](docs/images/Screenshot_06.jpg) |
+
+[方版海报](docs/images/Poster_Square.jpg)
 
 ## 在屋里玩什么
 
@@ -27,20 +33,21 @@
 - 拉起点发条，坐进赛车。六辆车从桌面出发，沿能并排容纳九辆车的路面过桥、折返，再从桥下穿回桌面。右扳机加速，左扳机制动，抓方向盘入弯。看 N₂O 表上的漂移充能刻度，蓄满后拉右侧黄铜杆。
 - 敲八只水晶杯，轻拍水晶球录四小节。把球倒过来就能清空。拿指挥棒指向乐手，让鼓、铃、弦乐和大提琴分别加入。
 - 在茶会灯前把双手竖成鹿角，看纸鹿走出窗框。换个角度，茶杯会挡住它。也可以举杯看影子，或拿起蒸汽茶壶。
-- 顺着沙发丝带滑到地毯上。拍站台铃等火车，或抓起扫帚穿金环。北墙巨幕用实体遥控器切换两集短剧。
+- 顺着沙发丝带滑到地毯上。拍站台铃等火车，或抓起扫帚穿金环。
+- 北墙的月夜冰湾是一块 14 米宽的巨幕。拿起座位旁的遥控器，用 B 开关，扣扳机暂停或继续，左右拨右摇杆切换两集短剧，上下调音量，按 A 换影院灯光。
 - 竞速、茶会、烤炉、核桃船、剧场和雪堡各有一件手办。把它们带回壁炉架，放在对应的黄铜槽里。第三件点亮树顶星，第六件让火车鸣笛、全屋放烟花。
 
 ### 厨房
 
 - 拉流苏绳叫电梯，进轿厢扳黄铜杆上楼。左手拿面团，向右转把烤盘送进炉子，关门拧旋钮。六秒后会跑出四个姜饼人。换成雪球、方糖，或者抓一只回来再烤，结果都不同。
-- 把糖放进弹弓勺斗，向下拍勺柄。棉花糖变跳垫，薄荷糖让餐具飘起来，跳跳糖撞开后满地弹。想自己飞，就瞬移进空勺斗。
-- 握住核桃船的桨向后划，拉黄铜杆下潜。伸手带鱼群转弯，敲船头的钟，等巨鲸从头顶游过。
+- 把糖放进弹弓勺斗，向下拍勺柄。红糖放烟花，紫色火箭糖会拐弯乱飞。想自己飞，就瞬移进空勺斗。
+- 握住核桃船的桨向后划，送回时船不会倒退。要倒船，停稳半秒再反向划。拉黄铜杆下潜，伸手带鱼群转弯，敲船头的钟唤鲸。
 
 ### 玩具房
 
-- 用任一摇杆移爪，扣扳机抓武器交给小士兵。看敌人头上的意图牌，把选中的立体卡插进中央槽。第六关打机械巨龙，输了就拉右侧红幕绳重开。
+- 站进地面金框，用任一摇杆移爪，扣扳机抓武器交给小士兵。看敌人头上的意图牌，把选中的立体卡插进中央槽。离框时战斗暂停。第六关打机械巨龙，输了就拉右侧金绳重开。
 - 双手来回搓大雪球，压上松果再砸向城堡。碰转盘中心停住碎块，腾出另一只手拨一块试试。逆时针倒放，顺时针快进。
-- 保龄球有膨胀、黑洞、分裂三种。滚球过箭带，碰铜铃让球瓶站定。放下护栏得双分；分裂球出手后再扣扳机或捏握键。
+- 膨胀球、磁力球、分裂球各有一条打法。撞铃让球瓶站定，连穿同侧双靶拿加分，放下护栏得双分。拿着分裂球时，等球出手后再扣扳机，让它一分为三。
 - 朝旋转的木桩抛圈，或用套索套住后拉回。奖品是发条小鹿，拧紧背上的钥匙，放到地毯上让它跑。
 
 ## 手柄速查
@@ -60,11 +67,11 @@
 
 - 导出环境：Unity `6000.3.30f1`、URP `17.3.0`（Forward+）、XR Interaction Toolkit `3.4.0`、PICO XR SDK `6.3.2`。
 - 目标：PICO Space Pro，Android `arm64-v8a`、IL2CPP，最低 API 29，目标 API 36。
-- 应用 ID：`io.github.zhhpan.toyescape`，版本 `0.2.0`（`versionCode 2`）。同一签名的 `0.1.1` 可直接覆盖安装。
+- 应用 ID：`io.github.zhhpan.toyescape`，版本 `0.2.1`（`versionCode 3`）。覆盖安装须与旧包使用同一签名。
 
 ### 在 Windows 上构建
 
-1. 安装 Git LFS，运行 `git lfs install`，用 Git 克隆仓库后在根目录执行 `git lfs pull`。游戏场景 `data.unity3d`、第二集短剧和两版宣传片使用 LFS。只有指针文件时，构建会提示补齐游戏资源。
+1. 安装 Git LFS，运行 `git lfs install`，用 Git 克隆仓库后在根目录执行 `git lfs pull`。游戏场景 `data.unity3d`、第二集短剧和演示视频使用 LFS。只有指针文件时，构建会提示补齐游戏资源。
 2. 通过 Unity Hub 安装上述编辑器及 Android Build Support、OpenJDK 17、SDK 36、Build Tools `36.0.0`、NDK `27.2.12479018`。
 3. 核对 [gradle.properties](gradle.properties) 中的 SDK、NDK、JDK 路径，以及 [启动模块](launcher/build.gradle) 和 [游戏模块](unityLibrary/build.gradle) 中的 `ndkPath`。路径与本机不同时只在本地调整。
 4. 在仓库根目录用 PowerShell 调用 Unity 附带的 Gradle `9.3.1`：
@@ -83,6 +90,13 @@ APK 写到 `launcher/build/outputs/apk/release/`。工程直接使用预编译�
 [PICO Vibe Lab 云端构建](https://developer-cn.picoxr.com/document/distribute/pico-vibelab-requirements/)能否拉取本仓库的 LFS 资源尚未验证。
 
 ## 更新记录
+
+### 0.2.0 → 0.2.1
+
+- 应用图标换成发条橘猫。手腕帮助补充各个玩法的动作和按键。
+- 武器剧场认脚下的金框，离开暂停，回来继续。雪堡倒塌后，即使离开一阵，也能把 28 块积木倒放回原位。
+- 赛车擦墙会减速，沿墙反打方向就能脱离。核桃船分清了回桨和主动倒划。
+- 糖果弹弓新增烟花糖和火箭糖。保龄球沿同一侧连穿双靶可加分。
 
 ### 0.1.1 → 0.2.0
 

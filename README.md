@@ -2,7 +2,7 @@
 
 在 PICO 上玩的一款微缩圣诞屋 VR 沙盒。你是个 10 厘米高的玩具小人，屋里有一只巨型橘猫和十几个能上手玩的机关。
 
-## 0.2.0 开发预览
+## 0.2.0 游玩预览
 
 两版都长 48 秒，分别用横、竖机位录自 Unity Play Mode，不是头显录屏。点封面打开 MP4。
 
@@ -15,8 +15,6 @@
 | ![六辆发条赛车并排起步](docs/images/race.jpg) | ![从泡泡穹顶看极光鲸和水母](docs/images/lagoon.jpg) |
 | **玩具房 · 武器剧场** | **客厅 · 飞行课** |
 | ![士兵掷出武器，金色闪电打中巨龙](docs/images/theatre.jpg) | ![骑扫帚穿过金环，右侧是月光下的冰山](docs/images/broom.jpg) |
-
-以下玩法和操作按开发版描述。这个分支同步了影片、截图和第二集短剧素材，**Android 预编译程序仍为 0.1.1**。用下面的工程构建，不能试玩这些新改动。
 
 ## 在屋里玩什么
 
@@ -58,15 +56,15 @@
 
 ## Android 工程
 
-这里是供 [PICO Vibe Lab](https://developer-cn.picoxr.com/document/distribute/pico-vibelab-requirements/) 使用的 **Unity 导出工程**，不能用 Unity Hub 打开。`launcher/` 是 Android 入口，`unityLibrary/` 包含游戏数据、原生库和 XR 配置。Unity 场景、C# 工程和 IL2CPP 中间文件不在本仓库。
+这里是 **Unity 导出的 Android Gradle 工程**，不能用 Unity Hub 打开。`launcher/` 是 Android 入口，`unityLibrary/` 包含游戏数据、原生库和 XR 配置。Unity 场景源文件、C# 工程和 IL2CPP 中间文件不在本仓库。
 
 - 导出环境：Unity `6000.3.30f1`、URP `17.3.0`（Forward+）、XR Interaction Toolkit `3.4.0`、PICO XR SDK `6.3.2`。
 - 目标：PICO Space Pro，Android `arm64-v8a`、IL2CPP，最低 API 29，目标 API 36。
-- 应用 ID：`io.github.zhhpan.toyescape`。本分支仍沿用 `0.1.1`（`versionCode 1`），供审阅，不是新发行版。
+- 应用 ID：`io.github.zhhpan.toyescape`，版本 `0.2.0`（`versionCode 2`）。同一签名的 `0.1.1` 可直接覆盖安装。
 
 ### 在 Windows 上构建
 
-1. 安装 Git LFS，运行 `git lfs install`，再在仓库根目录执行 `git lfs pull`。两版宣传片和第二集短剧使用 LFS；跳过这一步，拿到的可能只是指针文件。
+1. 安装 Git LFS，运行 `git lfs install`，用 Git 克隆仓库后在根目录执行 `git lfs pull`。游戏场景 `data.unity3d`、第二集短剧和两版宣传片使用 LFS。只有指针文件时，构建会提示补齐游戏资源。
 2. 通过 Unity Hub 安装上述编辑器及 Android Build Support、OpenJDK 17、SDK 36、Build Tools `36.0.0`、NDK `27.2.12479018`。
 3. 核对 [gradle.properties](gradle.properties) 中的 SDK、NDK、JDK 路径，以及 [启动模块](launcher/build.gradle) 和 [游戏模块](unityLibrary/build.gradle) 中的 `ndkPath`。路径与本机不同时只在本地调整。
 4. 在仓库根目录用 PowerShell 调用 Unity 附带的 Gradle `9.3.1`：
@@ -82,9 +80,11 @@ $jar = Join-Path (Split-Path $env:JAVA_HOME) 'Tools/gradle/lib/gradle-launcher-9
 
 APK 写到 `launcher/build/outputs/apk/release/`。工程直接使用预编译的 `libil2cpp.so`，所以 `:unityLibrary:buildIl2Cpp SKIPPED` 属于正常情况。原生库和元数据校验值见[预编译清单](.vibelab-prebuilt.json)。模板的本地 Release 使用调试签名，仅供验证。
 
+[PICO Vibe Lab 云端构建](https://developer-cn.picoxr.com/document/distribute/pico-vibelab-requirements/)能否拉取本仓库的 LFS 资源尚未验证。
+
 ## 更新记录
 
-### 0.1.1 之后 · 0.2.0 开发中
+### 0.1.1 → 0.2.0
 
 - 桌边遥控赛车换成驾驶舱和立交赛道，加入五名对手、车身碰撞和氮气拉杆。
 - 音杯排成弧形，录音改用水晶球。剪纸角色走到茶桌上，巨幕待机改成月下海面和冰山。
